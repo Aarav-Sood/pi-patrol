@@ -1,6 +1,9 @@
 import time
 from pathlib import Path
 
+# Author : Aarav Sood
+# Date Jan 27
+
 READ_INTERVAL = 5.0
 RETRY_INTERVAL = 2.2
 MAX_RETRIES = 3
